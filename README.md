@@ -28,14 +28,3 @@ Try the application live at https://pizzamatch.helen-choi.com/
 
 ### System Requirements
 None
-
-### Getting Started
-1. Clone the repository.
-
-        git clone https://github.com/helen-choi/pizzamatch.git
-
-2. Change working directory to the location of the newly cloned repository.
-
-        cd pizzamatch
-
-3. View the application by opening ```index.html``` in your browser.
